@@ -11,7 +11,6 @@ const data: { projects: Project[] } = {
       collaboration: "individual",
       featured: true,
       techStack: ["ASP.NET Core MVC", "C#", ".NET 4.8", "Razor Views", "Microsoft SQL Server", "IIS"],
-      image: "/projects/call-detail-reporting.png",
     },
     {
       id: 2,
@@ -22,7 +21,6 @@ const data: { projects: Project[] } = {
       collaboration: "individual",
       featured: true,
       techStack: ["React Native", "React Native Paper", "Node.js", "Express.js", "MongoDB", "SQLite", "Docker"],
-      image: "/projects/research-data-app.png",
     },
     {
       id: 3,
@@ -47,7 +45,6 @@ const data: { projects: Project[] } = {
       featured: false,
       techStack: ["React.js (Vite)", "Node.js", "Express.js", "MongoDB", "Tailwind CSS"],
       github: "https://github.com/NethmiThambawita/ZeroWasteHub-ITPM",
-      image: "/projects/zerowaste.png",
     },
     {
       id: 5,
@@ -59,7 +56,6 @@ const data: { projects: Project[] } = {
       featured: false,
       techStack: ["MongoDB", "Express.js", "React.js", "Node.js"],
       github: "https://github.com/NethmiThambawita/PawsPetCare",
-      image: "/projects/paws.png",
     },
     {
       id: 6,
