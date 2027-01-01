@@ -163,12 +163,22 @@ export default function ProjectCard({ project, index }: Props) {
                 <X size={18} />
               </button>
 
-              <video
-                src={project.video}
-                controls
-                autoPlay
-                className="w-full rounded-2xl border border-emerald-500/30 shadow-[0_0_60px_rgba(16,185,129,0.2)]"
-              />
+              {/^https?:\/\//.test(project.video) ? (
+                <iframe
+                  src={project.video}
+                  title={`${project.name} demo`}
+                  allow="autoplay; fullscreen"
+                  allowFullScreen
+                  className="aspect-video w-full rounded-2xl border border-emerald-500/30 bg-black shadow-[0_0_60px_rgba(16,185,129,0.2)]"
+                />
+              ) : (
+                <video
+                  src={project.video}
+                  controls
+                  autoPlay
+                  className="w-full rounded-2xl border border-emerald-500/30 shadow-[0_0_60px_rgba(16,185,129,0.2)]"
+                />
+              )}
             </div>
           </div>,
           document.body,

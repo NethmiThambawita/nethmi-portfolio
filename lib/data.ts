@@ -74,6 +74,17 @@ const data: { projects: Project[] } = {
       live: "https://serendib-trails.netlify.app/",
       image: "/projects/serendib-trails.png",
     },
+    {
+      id: 7,
+      name: "AI Customer Support Virtual Agent",
+      description:
+        "WhatsApp-based AI virtual agent that handles billing, orders, technical support, account changes, and complaints like a call center agent. Understands text and voice notes in English, Sinhala, and Tamil, replies with voice, keeps conversation memory, and escalates fraud, legal, and frustrated-customer cases to human agents without ever requesting passwords or card numbers.",
+      category: "personal",
+      collaboration: "individual",
+      featured: true,
+      techStack: ["n8n", "Google Gemini", "OpenAI TTS", "WhatsApp Business API"],
+      video: "https://drive.google.com/file/d/1v-Zj6-rSE_9M5l29M6XKGSYAnnA6BMhf/preview",
+    },
   ],
 };
 
