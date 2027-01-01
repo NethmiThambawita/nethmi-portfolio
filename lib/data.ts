@@ -38,18 +38,6 @@ const data: { projects: Project[] } = {
       video: "/projects/reclaim-demo.mp4",
     },
     {
-      id: 4,
-      name: "Zero Waste Web Application",
-      description:
-        "Waste management platform connecting citizens, waste collection services, and recycling centers, with streamlined collection requests and stakeholder communication.",
-      category: "personal",
-      collaboration: "group",
-      featured: false,
-      techStack: ["React.js (Vite)", "Node.js", "Express.js", "MongoDB", "Tailwind CSS"],
-      github: "https://github.com/NethmiThambawita/ZeroWasteHub-ITPM",
-      image: "/projects/zerowaste.png",
-    },
-    {
       id: 5,
       name: "PAWS Pet Care Web Application",
       description:
