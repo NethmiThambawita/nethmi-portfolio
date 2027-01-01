@@ -37,6 +37,10 @@ export default function ProjectCard({ project, index }: Props) {
           <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-emerald-500/10">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
+              ref={(img) => {
+                // Catch images that failed before hydration attached onError
+                if (img && img.complete && img.naturalWidth === 0) setImageFailed(true);
+              }}
               src={project.image}
               alt={project.name}
               onError={() => setImageFailed(true)}
